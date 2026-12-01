@@ -91,9 +91,11 @@ try
     Console.WriteLine("=================================================");
     Console.WriteLine("Carga de datos de origen finalizada.");
 
-    // NUEVA ETAPA: CARGA DE DIMENSIONES
-
+    // CARGA DE DIMENSIONES
     DimensionLoader.CargarDimensiones(connection);
+
+    // CARGA DE TABLAS DE HECHOS
+    FactLoader.CargarFacts(connection);
 
     Console.WriteLine();
     Console.WriteLine("=================================================");
